@@ -1,0 +1,12 @@
+{
+  "watch": ["src", "server.js"],
+  "ext": "js,json",
+  "ignore": [
+    "node_modules",
+    "SupportIA-Frontend/*",
+    "*.test.js",
+    "*.log",
+    ".git"
+  ],
+  "delay": "1000"
+}
